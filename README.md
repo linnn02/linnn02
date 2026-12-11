@@ -7,7 +7,7 @@
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=C77DFF&center=true&vCenter=true&width=650&lines=Fullstack+Developer;UI%2FUX+Designer;Frontend+%2B+Backend+%2B+AI+%E2%98%BE" alt="Typing SVG" />
   </a>
-
+  <br>
   <img src="https://komarev.com/ghpvc/?username=linnn02&label=profile%20views&color=9d4edd&style=for-the-badge" alt="Profile views" />
 
 </div>
